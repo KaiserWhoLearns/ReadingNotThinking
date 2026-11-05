@@ -3,9 +3,9 @@ __pycache__/
 .venv/
 .env
 .openai_key
-data/
-output/
-adapters/
-fonts/
+/data/
+/output/
+/adapters/
+/fonts/
 *.log
 .DS_Store
