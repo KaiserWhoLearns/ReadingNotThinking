@@ -1,0 +1,7 @@
+model,file,n,correct,accuracy,median_chars,truncated,empty,temperature,max_tokens
+Qwen2.5-VL-7B,gsm8k_qwen7b_image_only.json,1319,533,40.41,20,0,0,0.1,10000
+Qwen2.5-VL-32B,gsm8k_qwen32b_image_only.json,1319,1254,95.07,1024,0,0,0.1,10000
+Qwen3-VL-8B,gsm8k_qwen3_8b_image_only.json,1319,1147,86.96,424,14,0,0.1,10000
+InternVL3-8B,gsm8k_internlm_image_only.json,1319,931,70.58,715,0,0,0.1,10000
+InternVL3.5-8B,gsm8k_internvl35_image_only.json,1319,1260,95.53,1415,0,0,0.6,16384
+Pixtral-12B,gsm8k_pixtral_image_only.json,1319,966,73.24,818,7,0,0.1,10000
