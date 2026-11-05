@@ -1,0 +1,30 @@
+\begin{table*}[h]
+\centering
+\vspace{-2mm}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{@{}l l cc cc c|l l cc cc c@{}}
+\toprule
+& & \multicolumn{2}{c}{\textbf{Base}} & \multicolumn{2}{c}{\textbf{Distilled}} & & & & \multicolumn{2}{c}{\textbf{Base}} & \multicolumn{2}{c}{\textbf{Distilled}} & \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){10-11} \cmidrule(lr){12-13}
+\textbf{Train} & \textbf{Eval} & \TextCircle & \ImageCircle & \TextCircle & \ImageCircle & \makecell{\scriptsize$|\Delta|$} & \textbf{Train} & \textbf{Eval} & \TextCircle & \ImageCircle & \TextCircle & \ImageCircle & \makecell{\scriptsize$|\Delta|$} \\
+\midrule
+\multicolumn{7}{@{}c|}{\textbf{Qwen3-VL-8B}} & \multicolumn{7}{c@{}}{\textbf{InternVL3-8B}} \\
+\midrule
+\multirow{4}{*}{GSM8K} & GSM8K & 93.56 & 30.71 & \textbf{94.09} & \textbf{92.72} & 62.85$^{\dagger}$${\to}$\textbf{1.37}$^{\ddagger}$ & \multirow{4}{*}{GSM8K} & GSM8K & 78.01 & 42.53 & \textbf{90.30} & \textbf{90.14} & 35.48$^{\dagger}$${\to}$\textbf{0.16}$^{\ddagger}$ \\
+& ARC & 91.72 & 91.04 & 91.47 & 91.89 & 0.68${\to}$0.42 & & ARC & 92.24 & 90.27 & 91.38 & 89.33 & 1.97${\to}$2.05$^{\dagger}$ \\
+& MMLU & 78.44 & 71.01 & 75.49 & 72.70 & 7.43$^{\dagger}$${\to}$2.79$^{\dagger}$$^{\ddagger}$ & & MMLU & 59.83 & 33.93 & \textbf{75.16} & 68.00 & 25.90$^{\dagger}$${\to}$7.16$^{\dagger}$$^{\ddagger}$ \\
+& MMMU-Pro$^{\star}$ & 60.46 & 45.14 & 58.55 & 44.51 & -- & & MMMU-Pro$^{\star}$ & 48.09 & 33.35 & \textbf{54.51}$^{\dagger}$ & 32.54 & -- \\
+\midrule
+\noalign{\vskip 2pt}
+\multirow{4}{*}{MMLU} & GSM8K & 93.56 & 30.71 & 93.63 & 85.06 & 62.85$^{\dagger}$${\to}$8.57$^{\dagger}$$^{\ddagger}$ & \multirow{4}{*}{MMLU} & GSM8K & 78.01 & 42.53 & 87.95 & 85.75 & 35.48$^{\dagger}$${\to}$2.20 \\
+& ARC & 91.72 & 91.04 & 91.21 & 91.55 & 0.68${\to}$\textbf{0.34} & & ARC & 92.24 & 90.27 & 91.21 & \textbf{90.61} & 1.97${\to}$\textbf{0.60} \\
+& MMLU & 78.44 & 71.01 & 72.20 & 71.73 & 7.43$^{\dagger}$${\to}$\textbf{0.47}$^{\ddagger}$ & & MMLU & 59.83 & 33.93 & 73.60 & \textbf{72.45} & 25.90$^{\dagger}$${\to}$\textbf{1.15}$^{\dagger}$$^{\ddagger}$ \\
+& MMMU-Pro$^{\star}$ & 60.46 & 45.14 & 57.98 & 43.87 & -- & & MMMU-Pro$^{\star}$ & 48.09 & 33.35 & \textbf{55.26}$^{\dagger}$ & 34.68 & -- \\
+\bottomrule
+\end{tabular}
+\vspace{2mm}
+\caption{Self-distillation with Pure-Image inputs, Text-mode teachers, and LM-only LoRA. $|\Delta|$: absolute text--image gap (baseline$\to$distilled). $^{\star}$MMMU-Pro is a forgetting control: \TextCircle/\ImageCircle{} denote Standard/Vision, with no text--image gap. $^{\dagger}$ marks significant baseline/residual gaps or MMMU-Pro changes from baseline; $^{\ddagger}$ marks significant signed gap closure (Holm-adjusted $p<0.05$; Appendix~\ref{app:significance}).}
+\label{tab:self_distill}
+\end{table*}
+

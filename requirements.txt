@@ -1,0 +1,41 @@
+# Inference
+--extra-index-url https://download.pytorch.org/whl/cu126
+vllm==0.15.1
+torch==2.9.1+cu126
+torchvision==0.24.1
+transformers==4.57.6
+mistral_common==1.12.0
+numpy>=2.2,<2.3
+pillow>=10.0
+tqdm>=4.60
+einops
+timm
+qwen-vl-utils
+sentencepiece
+
+# Data preparation
+datasets
+
+# Self-distillation training
+peft
+trl
+
+# GPT-5 / GPT-5.2 runs, QASPER judging, error analysis
+openai
+anthropic
+
+# QASPER
+PyMuPDF
+reportlab
+requests
+
+# Error analysis
+pandas
+scikit-learn
+
+# Figures and tables
+matplotlib
+rapidfuzz
+scipy
+
+# self_distillation/self_distill.py (ablation table) also needs unsloth, which is not pinned here.

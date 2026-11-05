@@ -1,0 +1,22 @@
+\begin{table}[ht]
+\centering
+\scriptsize
+\caption{Image-to-Text FLOPs ratio across models and datasets.
+A ratio of $k$ indicates that processing the visual input requires $k\times$ the FLOPs of processing the equivalent text input.
+Missing entries indicate that the model does not support the corresponding configuration.}
+\label{app:tab:flops_ratio}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Dataset} & \textbf{InternVL3-8B} & \textbf{Pixtral-12B} & \textbf{Qwen2.5-7B-VL} & \textbf{Qwen2.5-32B-VL} & \textbf{Qwen3-VL-8B} & \textbf{Gemma3-4B} \\
+\midrule
+ARC        & 3.68  & 13.42 & 3.92  & 2.45  & 3.81  & 4.68  \\
+GSM8K      & 1.98  & 13.65 & 4.01  & 1.56  & 2.82  & 2.23  \\
+HumanEval  & 1.52  & 6.21  & 1.80  & 1.36  & 1.62  & 1.72  \\
+MMLU       & 3.45  & 12.78 & --    & 2.28  & 2.74  & 4.11  \\
+SQuAD      & 8.64  & 20.70 & 12.37 & 7.54  & 8.98  & 8.98  \\
+QASPER     & 8.33  & 29.29 & 9.38  & 5.91  & 6.50  & 1.80  \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Model & Dataset & WER (\%) & CER (\%) & \makecell{Image acc.\\(\%)} & $r$ & $p$ \\
+\midrule
+\multirow{3}{*}{Qwen3-VL-8B}
+ & MMLU & 2.7 & 0.6 & 76.0 & $+0.003$ & 0.98 \\
+ & GSM8K & 1.8 & 1.4 & 48.0 & $-0.015$ & 0.92 \\
+ & ARC & 0.9 & 1.5 & 92.0 & $-0.054$ & 0.71 \\
+\midrule
+\multirow{3}{*}{InternVL3-8B}
+ & MMLU & 6.1 & 1.7 & 42.0 & $-0.215$ & 0.13 \\
+ & GSM8K & 1.9 & 0.5 & 52.0 & $-0.144$ & 0.32 \\
+ & ARC & 2.2 & 0.8 & 68.0 & $-0.111$ & 0.44 \\
+\bottomrule
+\end{tabular}
+\caption{Handwriting transcription quality and task accuracy on 50 sampled items per model--dataset pair. WER and CER measure the separate transcription-only pass; image accuracy measures answers from the handwriting image-mode evaluation on the matched items. $r$ is the point-biserial correlation between per-item WER and answer correctness, with unadjusted $p$-values. None of the six correlations is significant at $p<0.05$.}
+\label{tab:handwriting_ocr}
+\end{table}

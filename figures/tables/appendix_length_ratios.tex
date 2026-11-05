@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\caption{Text/image mean-length ratios before and after self-distillation. GSM8K and MMLU identify the distillation data; 1.00 denotes equal mean lengths. $^{\star}$MMMU-Pro uses Standard/Vision ratios as a descriptive forgetting control. Ratios use unrounded means; a dash indicates unavailable outputs.}\label{tab:length_ratios}
+\begin{tabular}{@{}lrrr@{\hspace{16pt}}rrr@{}}
+\toprule
+& \multicolumn{3}{c}{\textbf{Qwen3-VL-8B}} & \multicolumn{3}{c}{\textbf{InternVL3-8B}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+& & \multicolumn{2}{c}{Self-distilled} & & \multicolumn{2}{c}{Self-distilled} \\
+\cmidrule(lr){3-4}\cmidrule(lr){6-7}
+Benchmark & Baseline & GSM8K & MMLU & Baseline & GSM8K & MMLU \\
+\midrule
+GSM8K & 33.04 & 1.02 & 1.00 & 0.93 & 1.01 & -- \\
+ARC & 2.48 & 0.24 & 1.03 & 5.55 & 2.37 & 1.05 \\
+MMLU & 5.04 & 0.20 & 1.02 & 0.04 & 1.54 & 1.08 \\
+\midrule
+MMMU-Pro$^{\star}$ & 0.96 & 1.02 & 0.89 & 1.11 & 0.90 & 0.90 \\
+\bottomrule
+\end{tabular}
+\vspace{8pt}
+\end{table}

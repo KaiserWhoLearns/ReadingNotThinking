@@ -1,0 +1,82 @@
+\begingroup
+\fontsize{8.5}{10}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llrrr@{\hspace{14pt}}rrr@{}}
+\caption{Mean response lengths (words) before and after self-distillation, split by answer correctness. T/I denote Pure Text/Pure Image; S/V denote MMMU-Pro Standard/Vision. A dash indicates unavailable outputs. Correct and incorrect means are conditioned separately within each stage.}\label{tab:lengths_distilled}\\
+\toprule
+& & \multicolumn{3}{c}{\textbf{Baseline}} & \multicolumn{3}{c}{\textbf{Self-distilled}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Benchmark & Mode & All & Correct & Incorrect & All & Correct & Incorrect \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+& & \multicolumn{3}{c}{\textbf{Baseline}} & \multicolumn{3}{c}{\textbf{Self-distilled}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Benchmark & Mode & All & Correct & Incorrect & All & Correct & Incorrect \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\rowcolor{black!6}
+\multicolumn{8}{@{}l}{\strut\textbf{Qwen3-VL-8B}\quad Distilled on GSM8K}\\*
+GSM8K & T & 121.5 & 93.9 & 521.4 & 112.3 & 86.0 & 530.3 \\*
+ & I & 3.7 & 6.7 & 2.4 & 109.9 & 85.3 & 423.3 \\
+\addlinespace[2pt]
+ARC & T & 8.7 & 9.0 & 5.3 & 2.0 & 1.8 & 4.1 \\*
+ & I & 3.5 & 3.5 & 3.2 & 8.4 & 8.0 & 11.9 \\
+\addlinespace[2pt]
+MMLU & T & 38.7 & 35.5 & 50.3 & 7.9 & 6.4 & 12.3 \\*
+ & I & 7.7 & 7.8 & 7.4 & 40.2 & 27.1 & 75.0 \\
+\addlinespace[2pt]
+MMMU-Pro & S & 1512.4 & 932.3 & 2399.5 & 1437.9 & 790.0 & 2353.3 \\*
+ & V & 1580.7 & 889.7 & 2149.3 & 1413.9 & 692.1 & 1992.8 \\
+\addlinespace[5pt]
+\rowcolor{black!6}
+\multicolumn{8}{@{}l}{\strut\textbf{Qwen3-VL-8B}\quad Distilled on MMLU}\\*
+GSM8K & T & 121.5 & 93.9 & 521.4 & 136.6 & 118.5 & 402.4 \\*
+ & I & 3.7 & 6.7 & 2.4 & 136.9 & 118.8 & 239.6 \\
+\addlinespace[2pt]
+ARC & T & 8.7 & 9.0 & 5.3 & 216.4 & 210.0 & 282.8 \\*
+ & I & 3.5 & 3.5 & 3.2 & 211.0 & 203.9 & 288.1 \\
+\addlinespace[2pt]
+MMLU & T & 38.7 & 35.5 & 50.3 & 262.1 & 234.0 & 335.0 \\*
+ & I & 7.7 & 7.8 & 7.4 & 258.1 & 228.6 & 333.2 \\
+\addlinespace[2pt]
+MMMU-Pro & S & 1512.4 & 932.3 & 2399.5 & 1702.0 & 978.3 & 2700.5 \\*
+ & V & 1580.7 & 889.7 & 2149.3 & 1907.8 & 979.0 & 2633.8 \\
+\addlinespace[5pt]
+\rowcolor{black!6}
+\multicolumn{8}{@{}l}{\strut\textbf{InternVL3-8B}\quad Distilled on GSM8K}\\*
+GSM8K & T & 131.4 & 141.5 & 95.6 & 148.5 & 146.0 & 171.7 \\*
+ & I & 142.0 & 144.4 & 140.2 & 147.3 & 145.7 & 162.0 \\
+\addlinespace[2pt]
+ARC & T & 13.1 & 12.6 & 18.8 & 97.4 & 94.4 & 129.9 \\*
+ & I & 2.4 & 2.3 & 3.3 & 41.2 & 38.3 & 65.6 \\
+\addlinespace[2pt]
+MMLU & T & 4.8 & 4.3 & 5.5 & 119.5 & 105.9 & 160.7 \\*
+ & I & 122.3 & 111.0 & 128.1 & 77.7 & 62.1 & 111.0 \\
+\addlinespace[2pt]
+MMMU-Pro & S & 215.2 & 156.3 & 269.7 & 270.3 & 203.6 & 350.3 \\*
+ & V & 194.7 & 150.9 & 216.6 & 300.2 & 213.9 & 341.9 \\
+\addlinespace[5pt]
+\rowcolor{black!6}
+\multicolumn{8}{@{}l}{\strut\textbf{InternVL3-8B}\quad Distilled on MMLU}\\*
+GSM8K & T & 131.4 & 141.5 & 95.6 & -- & -- & -- \\*
+ & I & 142.0 & 144.4 & 140.2 & 149.7 & 145.4 & 175.2 \\
+\addlinespace[2pt]
+ARC & T & 13.1 & 12.6 & 18.8 & 182.9 & 181.1 & 201.3 \\*
+ & I & 2.4 & 2.3 & 3.3 & 174.5 & 172.9 & 190.3 \\
+\addlinespace[2pt]
+MMLU & T & 4.8 & 4.3 & 5.5 & 217.4 & 205.0 & 251.9 \\*
+ & I & 122.3 & 111.0 & 128.1 & 201.1 & 187.8 & 236.1 \\
+\addlinespace[2pt]
+MMMU-Pro & S & 215.2 & 156.3 & 269.7 & 301.0 & 243.3 & 372.3 \\*
+ & V & 194.7 & 150.9 & 216.6 & 334.7 & 263.3 & 372.6 \\
+\addlinespace[5pt]
+\end{longtable}
+\endgroup

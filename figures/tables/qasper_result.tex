@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\tiny
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+\textbf{Dataset} & \textbf{Model} &
+\makecell{\textbf{Pure Text}\\(\TextCircle)} & \makecell{\textbf{Instr.+Image}\\(\TextCircle\ImageCircle)} & \makecell{\textbf{Pure}\\\textbf{Image}\\(\ImageCircle)} & \makecell{\textbf{OCR-2P}\\(\ImageCircle→\TextCircle)}  & \makecell{\textbf{OCR-1P}\\(\ImageCircle)}  \\
+\midrule
+
+\multirow{5}{*}{\textbf{QASPER}} & GPT-5.2 & 51.92 & \cellcolor{red!24}{75.10} & \cellcolor{red!26}{77.25} & - & \cellcolor{red!24}{74.27} \\
+ & Qwen2.5-7B-VL & 30.49 & \cellcolor{red!35}{66.32} & \cellcolor{red!33}{64.38} & - & \cellcolor{red!27}{57.05} \\
+ & Qwen3-VL-8B & 53.27 & \cellcolor{red!24}{76.25} & \cellcolor{red!20}{70.75} & - & \cellcolor{red!8}{56.89} \\
+ & InternVL3-8B & 44.02 & \cellcolor{red!26}{69.36} & \cellcolor{red!14}{54.43} & - & \cellcolor{red!15}{56.15} \\
+ & InternVL3.5-8B & 49.38 & \cellcolor{red!12}{57.66} & \cellcolor{red!15}{61.07} & - & \cellcolor{red!10}{55.68} \\
+
+\midrule
+
+\multirow{6}{*}{\textbf{SQuAD v2}} & GPT-5.2 & 97.50 & \cellcolor{blue!15}{85.50} & \cellcolor{blue!8}{94.00} & \cellcolor{blue!15}{85.50} & \cellcolor{blue!15}{85.50} \\
+ & Qwen2.5-7B-VL & 80.00 & \cellcolor{red!7}{82.50} & \cellcolor{red!8}{83.50} & \cellcolor{blue!8}{77.00} & \cellcolor{red!6}{81.50} \\
+ & Qwen3-VL-8B & 95.00 & \cellcolor{blue!13}{85.50} & \cellcolor{blue!14}{84.50} & \cellcolor{blue!13}{85.50} & \cellcolor{blue!14}{84.00} \\
+ & InternVL3-8B & 82.50 & \cellcolor{red!6}{84.00} & \cellcolor{blue!12}{73.50} & \cellcolor{blue!10}{76.50} & \cellcolor{blue!16}{69.50} \\
+ & InternVL3.5-8B & 98.00 & \cellcolor{blue!17}{83.50} & \cellcolor{blue!17}{84.00} & \cellcolor{blue!15}{86.00} & \cellcolor{blue!20}{79.50} \\
+ & Pixtral-12B & 91.50 & \cellcolor{blue!14}{81.00} & \cellcolor{blue!12}{83.50} & \cellcolor{blue!12}{82.50} & \cellcolor{blue!11}{84.50} \\
+
+\bottomrule
+\end{tabular}
+\caption{Performance of different input modalities on two real-image datasets \textsc{Qasper} and SQuAD v2. Cell shading indicates the performance difference relative to \texttt{Pure Text}: \colorbox{red!30}{red} indicates the modality outperforms text, \colorbox{blue!30}{blue} indicates it underperforms text. Image-based inputs such as \texttt{Pure Image} and \texttt{Instr.+Image} outperform \texttt{Pure Text} on \textsc{Qasper}, indicating that MLLMs can benefit from naturally occurring visual text.\protect\footnotemark}
+\label{tab:qasper_results}
+\vspace{0pt}
+\end{table*}
+\footnotetext{OCR-2P is omitted for QASPER due to the computational cost of running OCR on extremely long documents. Pixtral-12B is excluded from QASPER due to insufficient context length.}

@@ -1,0 +1,113 @@
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lrrrrrrr@{}}
+\caption{Performance across input modalities on all seven datasets. Values are percentages; definitions and provenance are discussed in Appendix~\ref{app:natural_rendered}. For the five diagnostic benchmarks, $^{\dagger}$ marks a significant difference from Pure Text (Holm-adjusted $p<0.05$; Appendix~\ref{app:significance}).}\label{app:tab:fulltable}\label{tab:full_table_results}\\
+\toprule
+Model & Text & \makecell{Natural\\Instr.+Img.} & \makecell{Natural\\Pure Img.} & OCR-1P & OCR-2P & \makecell{Rendered\\Pure Img.} & \makecell{Rendered\\Instr.+Img.} \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Model & Text & \makecell{Natural\\Instr.+Img.} & \makecell{Natural\\Pure Img.} & OCR-1P & OCR-2P & \makecell{Rendered\\Pure Img.} & \makecell{Rendered\\Instr.+Img.} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{8}{@{}l}{\textbf{MMLU (accuracy)}}\\*
+GPT-5.2 & 92.33 & -- & -- & 86.54$^{\dagger}$ & 86.72$^{\dagger}$ & 90.93$^{\dagger}$ & 91.06$^{\dagger}$ \\
+InternVL3-8B & 59.83 & -- & -- & 60.40 & 71.86$^{\dagger}$ & 33.93$^{\dagger}$ & 69.09$^{\dagger}$ \\
+InternVL3.5-8B & 63.97 & -- & -- & 77.65$^{\dagger}$ & 80.75$^{\dagger}$ & 62.27$^{\dagger}$ & 63.70 \\
+Pixtral-12B & 37.89 & -- & -- & 49.54$^{\dagger}$ & 44.25$^{\dagger}$ & 42.76$^{\dagger}$ & 41.60$^{\dagger}$ \\
+Qwen2.5-7B-VL & 67.80 & -- & -- & 65.46$^{\dagger}$ & 67.08 & 67.36 & 67.97 \\
+Qwen2.5-32B-VL & 78.34 & -- & -- & 76.55$^{\dagger}$ & 80.38$^{\dagger}$ & 73.79$^{\dagger}$ & 75.47$^{\dagger}$ \\
+Qwen3-VL-8B & 78.44 & -- & -- & 72.98$^{\dagger}$ & 73.61$^{\dagger}$ & 71.01$^{\dagger}$ & 72.29$^{\dagger}$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{ARC (accuracy)}}\\*
+GPT-5.2 & 96.25 & -- & -- & 97.70 & 97.18 & 95.48 & 92.24$^{\dagger}$ \\
+InternVL3-8B & 92.24 & -- & -- & 86.26$^{\dagger}$ & 90.53 & 90.27 & 91.30 \\
+InternVL3.5-8B & 92.66 & -- & -- & 93.26 & 93.52 & 92.66 & 92.41 \\
+Pixtral-12B & 84.64 & -- & -- & 72.10$^{\dagger}$ & 38.74$^{\dagger}$ & 61.77$^{\dagger}$ & 71.25$^{\dagger}$ \\
+Qwen2.5-7B-VL & 87.20 & -- & -- & 87.71 & 86.35 & 89.42 & 85.92 \\
+Qwen2.5-32B-VL & 93.09 & -- & -- & 94.62 & 94.37 & 90.02$^{\dagger}$ & 91.30 \\
+Qwen3-VL-8B & 91.72 & -- & -- & 92.92 & 92.75 & 91.04 & 91.38 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{GPQA (accuracy)}}\\*
+GPT-5.2 & 81.25 & -- & -- & 77.90 & 80.58 & 80.13 & 81.25 \\
+InternVL3-8B & 33.71 & -- & -- & 30.58 & 33.26 & 32.81 & 32.14 \\
+InternVL3.5-8B & 42.63 & -- & -- & 40.18 & 46.21 & 34.60$^{\dagger}$ & 40.40 \\
+Pixtral-12B & 31.25 & -- & -- & 29.69 & 30.36 & 27.23 & 30.36 \\
+Qwen2.5-7B-VL & 34.15 & -- & -- & 29.02 & 32.59 & 30.58 & 34.15 \\
+Qwen2.5-32B-VL & 42.41 & -- & -- & 43.08 & 43.30 & 43.97 & 41.52 \\
+Qwen3-VL-8B & 43.75 & -- & -- & 37.28 & 36.38 & 35.04$^{\dagger}$ & 39.29 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{GSM8K (accuracy)}}\\*
+GPT-5.2 & 95.83 & -- & -- & 77.86$^{\dagger}$ & 68.16$^{\dagger}$ & 96.51 & 85.14$^{\dagger}$ \\
+InternVL3-8B & 78.01 & -- & -- & 73.92 & 87.87$^{\dagger}$ & 42.53$^{\dagger}$ & 49.51$^{\dagger}$ \\
+InternVL3.5-8B & 95.30 & -- & -- & 95.60 & 94.47 & 95.30 & 95.22 \\
+Pixtral-12B & 3.79 & -- & -- & 75.89$^{\dagger}$ & 55.12$^{\dagger}$ & 8.11$^{\dagger}$ & 4.93 \\
+Qwen2.5-7B-VL & 19.48 & -- & -- & 20.09 & 20.17 & 24.79$^{\dagger}$ & 20.24 \\
+Qwen2.5-32B-VL & 95.07 & -- & -- & 66.41$^{\dagger}$ & 96.13 & 94.92 & 4.47$^{\dagger}$ \\
+Qwen3-VL-8B & 93.56 & -- & -- & 56.94$^{\dagger}$ & 94.77 & 30.71$^{\dagger}$ & 39.58$^{\dagger}$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{HumanEval (pass@1)}}\\*
+GPT-5.2 & 100.00 & -- & -- & 98.17 & 100.00 & 100.00 & 71.34$^{\dagger}$ \\
+InternVL3-8B & 56.71 & -- & -- & 71.34 & 78.05$^{\dagger}$ & 45.12 & 71.95 \\
+InternVL3.5-8B & 90.24 & -- & -- & 84.76 & 86.59 & 89.02 & 90.24 \\
+Pixtral-12B & 39.02 & -- & -- & 52.44 & 0.00$^{\dagger}$ & 47.56 & 79.27$^{\dagger}$ \\
+Qwen2.5-7B-VL & 59.15 & -- & -- & 52.44 & 64.02 & 65.24 & 83.54$^{\dagger}$ \\
+Qwen2.5-32B-VL & 69.51 & -- & -- & 84.76 & 82.32 & 85.98 & 22.56 \\
+Qwen3-VL-8B & 76.22 & -- & -- & 85.37 & 87.20 & 82.93 & 82.93 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{QASPER (full archive), F1}}\\*
+GPT-5.2 & 29.18 & 29.36 & 28.28 & 28.89 & -- & 27.25 & 29.76 \\
+InternVL3-8B & 21.60 & 16.32 & 12.51 & 15.51 & -- & 10.84 & 16.27 \\
+Pixtral-12B & -- & -- & -- & -- & -- & -- & -- \\
+Qwen2.5-32B-VL & 11.41 & 11.46 & 12.88 & 12.08 & -- & 13.40 & 11.46 \\
+Qwen2.5-7B-VL & 10.07 & 24.39 & 10.28 & 19.43 & -- & 19.26 & 24.31 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{QASPER (full archive), Acc.}}\\*
+GPT-5.2 & 55.44 & 76.99 & 75.19 & 75.92 & -- & 71.64 & 74.36 \\
+InternVL3-8B & 48.14 & 69.38 & 55.26 & 56.40 & -- & 46.28 & 62.97 \\
+Pixtral-12B & -- & -- & -- & -- & -- & -- & -- \\
+Qwen2.5-32B-VL & 43.18 & 77.37 & 75.12 & 76.02 & -- & 72.85 & 74.36 \\
+Qwen2.5-7B-VL & 35.56 & 68.48 & 65.78 & 58.20 & -- & 64.68 & 65.64 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{QASPER (Table 2 subset), F1}}\\*
+GPT-5.2 & 25.56 & 29.64 & 29.61 & 29.19 & -- & 27.86 & 30.15 \\
+InternVL3-8B & 17.78 & 16.91 & 13.07 & 15.54 & -- & 11.20 & 16.71 \\
+Pixtral-12B & -- & -- & -- & -- & -- & -- & -- \\
+Qwen2.5-32B-VL & 12.06 & 12.13 & 10.70 & 12.92 & -- & 10.44 & 11.55 \\
+Qwen2.5-7B-VL & 10.60 & 25.44 & 19.45 & 20.73 & -- & 19.14 & 24.26 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{QASPER (Table 2 subset), Acc.}}\\*
+GPT-5.2 & 51.92 & 75.10 & 77.25 & 74.27 & -- & 70.88 & 70.47 \\
+InternVL3-8B & 44.02 & 69.36 & 54.43 & 56.15 & -- & 44.64 & 62.57 \\
+Pixtral-12B & -- & -- & -- & -- & -- & -- & -- \\
+Qwen2.5-32B-VL & 37.71 & 76.35 & 76.14 & 76.56 & -- & 71.36 & 70.05 \\
+Qwen2.5-7B-VL & 30.49 & 66.32 & 64.38 & 57.05 & -- & 62.09 & -- \\
+Qwen3-VL-8B & 53.27 & 76.25 & 70.75 & 56.89 & -- & -- & -- \\
+InternVL3.5-8B & 49.38 & 57.66 & 61.07 & 55.68 & -- & -- & -- \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{SQuAD v2 (100 matched questions), F1}}\\*
+GPT-5.2 & 78.92 & 68.77 & 72.44 & 68.15 & 65.38 & 75.77 & 81.51 \\
+InternVL3-8B & 32.59 & 32.17 & 24.98 & 18.63 & 26.12 & 14.83 & 38.04 \\
+InternVL3.5-8B & 48.78 & 26.89 & 13.91 & 28.51 & 6.10 & 17.13 & 32.52 \\
+Pixtral-12B & 74.17 & 32.72 & 19.24 & 33.07 & 31.58 & 7.06 & 39.02 \\
+Qwen2.5-7B-VL & 6.63 & 25.60 & 27.03 & 30.32 & 29.30 & 29.10 & 35.41 \\
+Qwen2.5-32B-VL & 13.85 & 25.95 & 20.40 & 26.09 & 24.27 & 28.34 & 29.65 \\
+Qwen3-VL-8B & 66.46 & 36.47 & 27.56 & 33.12 & 20.38 & 32.42 & 45.26 \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{SQuAD v2 (100 matched questions), accuracy}}\\*
+GPT-5.2 & 97.50 & 85.50 & 94.00 & 85.50 & 85.50 & 95.50 & 98.00 \\
+InternVL3-8B & 82.50 & 84.00 & 73.50 & 69.50 & 76.50 & 79.50 & 94.00 \\
+InternVL3.5-8B & 98.00 & 83.50 & 84.00 & 79.50 & 86.00 & 91.00 & 96.00 \\
+Pixtral-12B & 91.50 & 81.00 & 83.50 & 84.50 & 82.50 & 81.00 & 93.00 \\
+Qwen2.5-7B-VL & 80.00 & 82.50 & 83.50 & 81.50 & 77.00 & 90.00 & 93.50 \\
+Qwen2.5-32B-VL & 86.50 & 84.00 & 87.00 & 83.00 & 83.50 & 95.50 & 95.00 \\
+Qwen3-VL-8B & 95.00 & 85.50 & 84.50 & 84.00 & 85.50 & 95.50 & 97.50 \\
+\end{longtable}
+\endgroup

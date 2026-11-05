@@ -1,0 +1,23 @@
+\begin{wraptable}{r}{0.52\textwidth}
+\vspace{-13pt}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l cc cc c@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{Baseline}} & \multicolumn{2}{c}{\textbf{Self-Distilled}} & \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+\textbf{Strategy} & \makecell{\scriptsize\textbf{Text}\\\scriptsize(\TextCircle)} & \makecell{\scriptsize\textbf{Image}\\\scriptsize(\ImageCircle)} & \makecell{\scriptsize\textbf{Text}\\\scriptsize(\TextCircle)} & \makecell{\scriptsize\textbf{Image}\\\scriptsize(\ImageCircle)} & \makecell{\scriptsize$|\Delta|$} \\
+\midrule
+ViT+LM (unfiltered) & \multirow{4}{*}{93.56} & \multirow{4}{*}{30.71} & 93.71 & 91.28 & 2.43 \\
+ViT+LM (filtered) &  &   & 93.03 & 92.57 & \textbf{0.46} \\
+ViT-only &  &  & 93.25 & 85.29 & 7.96 \\
+LM-only &  &  & \textbf{94.09} & \textbf{92.72} & 1.37 \\
+\bottomrule
+\end{tabular}
+\vspace{1mm}
+\caption{Ablation on Qwen3-VL-8B + GSM8K: filtered vs.\ unfiltered traces, and ViT+LM / ViT-only / LM-only adaptation. LM-only with filtered traces is the canonical recipe. $|\Delta|$: text--image gap.}
+\label{tab:selfdistillablation}
+\vspace{-12pt}
+\end{wraptable}
+

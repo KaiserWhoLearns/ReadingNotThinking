@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering
+\resizebox{0.8\columnwidth}{!}{
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Dataset} & \textbf{Domain} & \textbf{Metric} & \textbf{\#Samples} & \textbf{Proportion (\%)} \\
+\midrule
+MMLU          & Knowledge (57 subjects) & Acc.       & 14,042 & 81.9 \\
+ARC           & Science reasoning       & Acc.       & 1,172  & 6.8  \\
+GPQA          & Graduate-level QA       & Acc.       & 448    & 2.6  \\
+GSM8K         & Math reasoning          & Acc.       & 1,319  & 7.7  \\
+HumanEval     & Code generation         & Pass$@$1   & 164    & 1.0  \\
+\hdashline
+QASPER        & Document QA             & F1 / Acc.  & 1,445  & ---  \\
+SQuAD v2      & Reading comprehension   & F1 / Acc.  & 100    & ---  \\
+\midrule
+\multicolumn{3}{l}{\textbf{Total (synthetic-image benchmarks)}} & \textbf{17,145} & \textbf{100.0} \\
+\bottomrule
+\end{tabular}
+}
+\vspace{8pt}
+\caption{Dataset statistics and composition.}
+\label{tab:dataset_stat}
+\end{table}

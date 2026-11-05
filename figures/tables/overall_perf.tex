@@ -1,0 +1,46 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}cl|ccccc|cl|ccccc@{}}
+\toprule
+\textbf{Dataset} & \textbf{Model} & \makecell{\scriptsize\textbf{Pure}\\\scriptsize\textbf{Text}\\\scriptsize(\TextCircle)} & \makecell{\scriptsize\textbf{Instr.+}\\\scriptsize\textbf{Image}\\\scriptsize(\TextCircle\ImageCircle)} & \makecell{\scriptsize\textbf{Pure}\\\scriptsize\textbf{Image}\\\scriptsize(\ImageCircle)} & \makecell{\scriptsize\textbf{OCR-1P}\\\scriptsize(\ImageCircle→\TextCircle)} & \makecell{\scriptsize\textbf{OCR-2P}\\\scriptsize(\ImageCircle→\TextCircle)} & \textbf{Dataset} & \textbf{Model} & \makecell{\scriptsize\textbf{Pure}\\\scriptsize\textbf{Text}\\\scriptsize(\TextCircle)} & \makecell{\scriptsize\textbf{Instr.+}\\\scriptsize\textbf{Image}\\\scriptsize(\TextCircle\ImageCircle)} & \makecell{\scriptsize\textbf{Pure}\\\scriptsize\textbf{Image}\\\scriptsize(\ImageCircle)} & \makecell{\scriptsize\textbf{OCR-1P}\\\scriptsize(\ImageCircle→\TextCircle)} & \makecell{\scriptsize\textbf{OCR-2P}\\\scriptsize(\ImageCircle→\TextCircle)} \\\\
+\midrule
+\multirow{7}{*}{\textbf{MMLU}} & \tiny{GPT-5.2} & 92.33 & \cellcolor{blue!6}{91.06}$^{\dagger}$ & \cellcolor{blue!6}{90.93}$^{\dagger}$ & \cellcolor{blue!10}{86.54}$^{\dagger}$ & \cellcolor{blue!10}{86.72}$^{\dagger}$ & \multirow{7}{*}{\textbf{GPQA}} & \tiny{GPT-5.2} & 81.25 & 81.25 & \cellcolor{blue!6}{80.13} & \cellcolor{blue!8}{77.90} & \cellcolor{blue!6}{80.58} \\
+
+ & \tiny{InternVL3-8B} & 59.83 & \cellcolor{red!13}{69.09}$^{\dagger}$ & \cellcolor{blue!27}{33.93}$^{\dagger}$ & \cellcolor{red!5}{60.40} & \cellcolor{red!15}{71.86}$^{\dagger}$ &  & \tiny{InternVL3-8B} & 33.71 & \cellcolor{blue!6}{32.14} & \cellcolor{blue!6}{32.81} & \cellcolor{blue!8}{30.58} & \cellcolor{blue!5}{33.26} \\
+
+ & \tiny{InternVL3.5-8B} & 63.97 & \cellcolor{blue!5}{63.70} & \cellcolor{blue!6}{62.27}$^{\dagger}$ & \cellcolor{red!16}{77.65}$^{\dagger}$ & \cellcolor{red!19}{80.75}$^{\dagger}$ &  & \tiny{InternVL3.5-8B} & 42.63 & \cellcolor{blue!7}{40.40} & \cellcolor{blue!12}{34.60}$^{\dagger}$ & \cellcolor{blue!7}{40.18} & \cellcolor{red!8}{46.21} \\
+
+ & \tiny{Pixtral-12B} & 37.89 & \cellcolor{red!8}{41.60}$^{\dagger}$ & \cellcolor{red!9}{42.76}$^{\dagger}$ & \cellcolor{red!15}{49.54}$^{\dagger}$ & \cellcolor{red!10}{44.25}$^{\dagger}$ &  & \tiny{Pixtral-12B} & 31.25 & \cellcolor{blue!6}{30.36} & \cellcolor{blue!8}{27.23} & \cellcolor{blue!6}{29.69} & \cellcolor{blue!6}{30.36} \\
+
+ & \tiny{Qwen2.5-7B-VL} & 67.80 & \cellcolor{red!5}{67.97} & \cellcolor{blue!5}{67.36} & \cellcolor{blue!7}{65.46}$^{\dagger}$ & \cellcolor{blue!6}{67.08} &  & \tiny{Qwen2.5-7B-VL} & 34.15 & 34.15 & \cellcolor{blue!8}{30.58} & \cellcolor{blue!9}{29.02} & \cellcolor{blue!6}{32.59} \\
+
+ & \tiny{Qwen2.5-32B-VL} & 78.34 & \cellcolor{blue!7}{75.47}$^{\dagger}$ & \cellcolor{blue!9}{73.79}$^{\dagger}$ & \cellcolor{blue!6}{76.55}$^{\dagger}$ & \cellcolor{red!7}{80.38}$^{\dagger}$ &  & \tiny{Qwen2.5-32B-VL} & 42.41 & \cellcolor{blue!6}{41.52} & \cellcolor{red!6}{43.97} & \cellcolor{red!6}{43.08} & \cellcolor{red!6}{43.30} \\
+
+ & \tiny{Qwen3-VL-8B} & 78.44 & \cellcolor{blue!10}{72.29}$^{\dagger}$ & \cellcolor{blue!11}{71.01}$^{\dagger}$ & \cellcolor{blue!10}{72.98}$^{\dagger}$ & \cellcolor{blue!9}{73.61}$^{\dagger}$ &  & \tiny{Qwen3-VL-8B} & 43.75 & \cellcolor{blue!9}{39.29} & \cellcolor{blue!12}{35.04}$^{\dagger}$ & \cellcolor{blue!10}{37.28} & \cellcolor{blue!11}{36.38} \\
+
+\midrule
+
+\multirow{7}{*}{\textbf{ARC}} & \tiny{GPT-5.2} & 96.25 & \cellcolor{blue!8}{92.24}$^{\dagger}$ & \cellcolor{blue!6}{95.48} & \cellcolor{red!6}{97.70} & \cellcolor{red!6}{97.18} & \multirow{7}{*}{\textbf{GSM8K}} & \tiny{GPT-5.2} & 95.83 & \cellcolor{blue!14}{85.14}$^{\dagger}$ & \cellcolor{red!6}{96.51} & \cellcolor{blue!20}{77.86}$^{\dagger}$ & \cellcolor{blue!28}{68.16}$^{\dagger}$ \\
+
+ & \tiny{InternVL3-8B} & 92.24 & \cellcolor{blue!6}{91.30} & \cellcolor{blue!7}{90.27} & \cellcolor{blue!10}{86.26}$^{\dagger}$ & \cellcolor{blue!6}{90.53} &  & \tiny{InternVL3-8B} & 78.01 & \cellcolor{blue!29}{49.51}$^{\dagger}$ & \cellcolor{blue!35}{42.53}$^{\dagger}$ & \cellcolor{blue!8}{73.92} & \cellcolor{red!13}{87.87}$^{\dagger}$ \\
+
+ & \tiny{InternVL3.5-8B} & 92.66 & \cellcolor{blue!5}{92.41} & 92.66 & \cellcolor{red!6}{93.26} & \cellcolor{red!6}{93.52} &  & \tiny{InternVL3.5-8B} & 95.30 & \cellcolor{blue!5}{95.22} & 95.30 & \cellcolor{red!5}{95.60} & \cellcolor{blue!6}{94.47} \\
+
+ & \tiny{Pixtral-12B} & 84.64 & \cellcolor{blue!16}{71.25}$^{\dagger}$ & \cellcolor{blue!24}{61.77}$^{\dagger}$ & \cellcolor{blue!15}{72.10}$^{\dagger}$ & \cellcolor{blue!43}{38.74}$^{\dagger}$ &  & \tiny{Pixtral-12B} & 3.79 & \cellcolor{red!6}{4.93} & \cellcolor{red!9}{8.11}$^{\dagger}$ & \cellcolor{red!55}{75.89}$^{\dagger}$ & \cellcolor{red!48}{55.12}$^{\dagger}$ \\
+
+ & \tiny{Qwen2.5-7B-VL} & 87.20 & \cellcolor{blue!6}{85.92} & \cellcolor{red!7}{89.42} & \cellcolor{red!5}{87.71} & \cellcolor{blue!6}{86.35} &  & \tiny{Qwen2.5-7B-VL} & 19.48 & \cellcolor{red!6}{20.24} & \cellcolor{red!9}{24.79}$^{\dagger}$ & \cellcolor{red!6}{20.09} & \cellcolor{red!6}{20.17} \\
+
+ & \tiny{Qwen2.5-32B-VL} & 93.09 & \cellcolor{blue!6}{91.30} & \cellcolor{blue!8}{90.02}$^{\dagger}$ & \cellcolor{red!6}{94.62} & \cellcolor{red!6}{94.37} &  & \tiny{Qwen2.5-32B-VL} & 95.07 & \cellcolor{blue!55}{4.47}$^{\dagger}$ & \cellcolor{blue!5}{94.92} & \cellcolor{blue!29}{66.41}$^{\dagger}$ & \cellcolor{red!6}{96.13} \\
+
+ & \tiny{Qwen3-VL-8B} & 91.72 & \cellcolor{blue!5}{91.38} & \cellcolor{blue!6}{91.04} & \cellcolor{red!6}{92.92} & \cellcolor{red!6}{92.75} &  & \tiny{Qwen3-VL-8B} & 93.56 & \cellcolor{blue!50}{39.58}$^{\dagger}$ & \cellcolor{blue!55}{30.71}$^{\dagger}$ & \cellcolor{blue!36}{56.94}$^{\dagger}$ & \cellcolor{red!6}{94.77} \\
+
+\bottomrule
+
+\end{tabular}%
+}% end resizebox
+\caption{Performance of different input modalities on four synthetic-image datasets (MMLU, ARC, GPQA, GSM8K). Cell shading indicates the performance difference relative to \texttt{Pure Text}: \colorbox{red!30}{red} indicates the modality outperforms text, \colorbox{blue!30}{blue} indicates it underperforms text, and stronger shading reflects larger gaps. All HumanEval results throughout this paper are reported in \cref{app:humaneval} due to small dataset size and high pass@1 variance~\citep{chen2021evaluating}. $^{\dagger}$: significant difference from Pure Text (Holm-adjusted $p<0.05$; Appendix~\ref{app:significance}).}
+\label{tab:overall_across_tasks}
+\vspace{-3mm}
+\end{table*}

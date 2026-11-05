@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering
+\scriptsize
+\begin{tabular}{@{}l|ccccc@{}}
+\toprule
+\textbf{Model} & \makecell{\scriptsize\textbf{Pure}\\\scriptsize\textbf{Text}\\\scriptsize(\TextCircle)} & \makecell{\scriptsize\textbf{Instr.+}\\\scriptsize\textbf{Image}\\\scriptsize(\TextCircle\ImageCircle)} & \makecell{\scriptsize\textbf{Pure}\\\scriptsize\textbf{Image}\\\scriptsize(\ImageCircle)} & \makecell{\scriptsize\textbf{OCR-1P}\\\scriptsize(\ImageCircle→\TextCircle)} & \makecell{\scriptsize\textbf{OCR-2P}\\\scriptsize(\ImageCircle→\TextCircle)} \\
+\midrule
+\tiny{GPT-5.2} & 100.00 & \cellcolor{blue!29}{71.34}$^{\dagger}$ & 100.00 & \cellcolor{blue!7}{98.17} & 100.00 \\
+\tiny{InternVL3-8B} & 56.71 & \cellcolor{red!18}{71.95} & \cellcolor{blue!15}{45.12} & \cellcolor{red!17}{71.34} & \cellcolor{red!23}{78.05}$^{\dagger}$ \\
+\tiny{InternVL3.5-8B} & 90.24 & 90.24 & \cellcolor{blue!6}{89.02} & \cellcolor{blue!10}{84.76} & \cellcolor{blue!8}{86.59} \\
+\tiny{Pixtral-12B} & 39.02 & \cellcolor{red!39}{79.27}$^{\dagger}$ & \cellcolor{red!12}{47.56} & \cellcolor{red!16}{52.44} & \cellcolor{blue!38}{0.00}$^{\dagger}$ \\
+\tiny{Qwen2.5-7B-VL} & 59.15 & \cellcolor{red!25}{83.54}$^{\dagger}$ & \cellcolor{red!10}{65.24} & \cellcolor{blue!11}{52.44} & \cellcolor{red!9}{64.02} \\
+\tiny{Qwen2.5-32B-VL} & 69.51 & \cellcolor{blue!44}{22.56} & \cellcolor{red!19}{85.98} & \cellcolor{red!18}{84.76} & \cellcolor{red!16}{82.32} \\
+\tiny{Qwen3-VL-8B} & 76.22 & \cellcolor{red!11}{82.93} & \cellcolor{red!11}{82.93} & \cellcolor{red!13}{85.37} & \cellcolor{red!14}{87.20} \\
+\bottomrule
+\end{tabular}
+\vspace{2mm}
+\caption{HumanEval (pass@1) results across input modalities. Cell shading indicates performance difference relative to \texttt{Pure Text}: \colorbox{red!30}{red} = outperforms text, \colorbox{blue!30}{blue} = underperforms text. Results exhibit high variance due to the small dataset size (164 instances) and the inherent instability of pass@1 estimation from limited samples~\citep{chen2021evaluating}. $^{\dagger}$: significant difference from Pure Text (Holm-adjusted $p<0.05$; Appendix~\ref{app:significance}).}
+\label{tab:humaneval_results}
+\end{table}
