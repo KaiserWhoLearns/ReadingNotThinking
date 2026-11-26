@@ -1,0 +1,30 @@
+# Inference
+--extra-index-url https://download.pytorch.org/whl/cu126
+vllm==0.15.1
+torch==2.9.1+cu126
+torchvision==0.24.1
+transformers==4.57.6
+mistral_common==1.12.0
+numpy>=2.2,<2.3
+pillow>=10.0
+tqdm>=4.60
+einops
+timm
+qwen-vl-utils
+sentencepiece
+
+# Data preparation
+datasets
+
+# GPT runs
+openai
+
+# QASPER
+PyMuPDF
+reportlab
+requests
+
+# Self-distillation
+peft
+trl
+# self_distillation/self_distill.py also needs unsloth, which is not pinned here.
